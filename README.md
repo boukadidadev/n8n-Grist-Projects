@@ -82,17 +82,7 @@ Complete documentation on:
 
 # 🗂 **Documentation Structure (Outline)**
 
-All technical documents are structured as follows:
 
-Outils (Infrastructure)
-└── Grist
-├── Applications
-│ ├── HR Systems
-│ └── SEO Systems
-├── Social Media Automation
-├── Technical Guides
-├── User Guides
-└── Formules Grist – Table Staff
 
 All tasks are documented in OpenProject with:
 - Dates  
